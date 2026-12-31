@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="80" height="36" viewBox="0 0 80 36" fill="none" role="img" aria-labelledby="title">
+<title id="title">Email</title>
+<style>
+@font-face{font-family:'Geist';font-style:normal;font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAAQgABAAAAAAB9gAAAPGAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgToccgZgP1NUQVREAEwRCAqDQIMACxQAATYCJAMkBCAFg2wHIAwHG3AGyC4KY3BPU2LCkUxvNeXh8GQm1I+L4P/J7uvcV939UX9mATGaeMkMYraO5GyDBEL9z1z7E0R8Z2K473ZimpFQPUQeFULjkYjwQH/q+4NyxWAH6aZYrzwHLvAwlFrUfrPdNhxwJgl0AXDWlQbUjXbbviCy/+dy+v/dtvV8NbZIFOpeuu2sF0h3iAW6BnV2QJVoFh1YQDqBIXNrTqERffaRPeSIGBYjDunRi0AgBwCMEUdiKSKQ1ZgZPnVvHsLirppLwOIpF4zD4p0spGARDggBAd2CuRT0AwGJmDRJM63hYDwvXIzwPnwnKT8h/A7fQPgCwxDCvysg1U8CkhDjxBKelNQtverO6JA+GLWnv3NoWUu6YxTEo3MXAfTJ/mEXG9u5tLAd8vsbuTXyK80G3dNUYpOFriQv2XGi8Dh8FcNaGQ1AP59HS5CHTlii/KyRc8cmfDOTTO/+iYZIUhnYCmC13YTKBomkGSgOBdWh73CkgABzHmQCqQmiOJwjFmoBgIAA6uorAAMOFIcRKA7XGpCVZkwPpKhkCTAgMRauhP1hx6EggK5QAoUAZAAUBaTAAsBOoDSgOABArASkKVneqZmLcnUjH+eRIxcc0RYvxTzpuq6zNvLviV+fZMlm79l0KLvuH5XY9ThG3gHS8I/Hkqs+9pFf57wbS5b34GjE7NO1W50x6JuSWLmlpetsK8QfvUI8Iz8Pp/l/Rt4e/86l4N8P82+4XPubx+OfVTvuatNs18n5Sf6g0sVNIpOL/BR7WKjYcOvecNW4QPBe0GN3dWWY1MFkdeHTd1b4OXOV/pSmjk3DV/Nv7UbENiZpReuOgo2aRJff9Q86jdP9aHOw68TjmW5VBK0HirljbMcxo0vmUtCKnG3QeobWKVxX01Wus1ALbx1LxQBqwkEiPdCN0wD6AM7bPXcSgL6/7osx181Y+29p514Cz47PHFbsf3WUuuWrq2P3IGEAhJ/WdM8AZqceWO28TBwN3DgFjmML+AH6BOjnUDZZXdoA1IWAjKZQaUYsg6e8dTjKGWAP14dPsi75TL5TPqexhi9Slh9j2osJJY4R5FTF8nRJrElnb1OLQTBUWhIpxaeAlBBF2RIUEFWUdCIoKiyiwFNC8wpE9p8xrCiBlHMsKCcvKi2FICOmJSWdj0fk47tlcGyfwyZDvhXMM9MOaRlVOUY3CXJSckqEQxFBBMOiXTlpMUEUGjZFhVZO848IXAk7CzLy9CQkwqJCB4r8xChpSRIlQTmUoISaqMuhL3hYAQ8GgLCLpmzygsLKc9FG) format('woff2');unicode-range:U+45,U+61,U+69,U+6C,U+6D}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="80" height="36" rx="18" fill="#0d1014"/>
+<rect x=".5" y=".5" width="79" height="35" rx="17.5" fill="url(#g1)" stroke="#fff" stroke-opacity=".14"/>
+<g transform="translate(12 11) scale(0.58)" fill="none" stroke="#b4bac4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></g>
+<text x="33" y="22.5" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" letter-spacing="-0.13" fill="#eef0f3">Email</text>
+</svg>

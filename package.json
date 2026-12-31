@@ -1,0 +1,18 @@
+{
+  "name": "dhanrajgupta2736-profile",
+  "private": true,
+  "type": "module",
+  "description": "GitHub profile README for dhanrajgupta2736. The SVGs in assets/ are generated from scripts/content.mjs.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "^6.0.2",
+    "@fontsource-variable/geist-mono": "^6.0.2",
+    "@fontsource/instrument-serif": "^6.0.1",
+    "fontkit": "^3.1.1",
+    "lucide-static": "^1.98.0",
+    "simple-icons": "^16.42.0",
+    "subset-font": "^2.10.0"
+  }
+}

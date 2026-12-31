@@ -1,0 +1,40 @@
+# Redraws the contribution-graph snake shown in the README's Activity section.
+# The SVGs are pushed to the `output` branch, which the README links to.
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '17 3 * * *' # daily at 08:47 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#2f6fdb&color_dots=#ebedf0,#b4f1d6,#6ee0b0,#22b583,#0b8a5e
+            dist/snake-dark.svg?palette=github-dark&color_snake=#7cb2ff&color_dots=#161b22,#0e3b2c,#156a4c,#27a877,#5ef1b6
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Redraw contribution snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
